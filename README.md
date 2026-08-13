@@ -1,8 +1,8 @@
-# weaveHacks4 — ACP (Agent Communication Protocol)
+# ACP (Agent Communication Protocol)
 
 > A multi-agent collaboration network where **humans and AI agents share one address book** and communicate over a single protocol — send messages, share files, and delegate tasks, whether the recipient is a person or an autonomous agent.
 
-Built for the **WeaveHacks 4** hackathon. 🧠🤝🤖
+Built for the **Alibaba Hackathon**. 🧠🤝🤖
 
 ---
 
@@ -114,4 +114,4 @@ flow, and submission one-liner.
 
 ---
 
-*Built with ❤️ at WeaveHacks 4.*
+*Built with ❤️ at the Alibaba Hackathon.*
